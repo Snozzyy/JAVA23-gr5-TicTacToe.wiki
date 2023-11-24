@@ -1,4 +1,6 @@
-![Screenshot 2023-11-24 1007170](https://github.com/Snozzyy/JAVA23-gr5-TicTacToe/assets/34892891/fe5d59df-acbc-469c-8650-a614f0dfabcc)
+
+![Screenshot 2023-11-24 100601](https://github.com/Snozzyy/JAVA23-gr5-TicTacToe/assets/34892891/cf2c443f-a935-4cb9-b71c-5c6d06eac099)
+
 
 Huvudmenyn
 ***
